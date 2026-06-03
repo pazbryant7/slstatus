@@ -69,6 +69,3 @@ static const struct arg args[] = {
     {datetime, "%s", "%A %B %d - %H:%M ", 1, -1},
     {run_command, "%s", "/home/bryant/bin/utilities/slstatus-recording", 0, 1},
 };
-
-/* maximum output string length */
-#define MAXLEN CMDLEN *LEN(args)
