@@ -17,10 +17,7 @@
         });
         devShells.default = pkgs.mkShell {
           packages = with pkgs; [
-            gcc
-            gnumake
-            pkg-config
-            libX11
+            clang-tools
           ];
         };
         formatter = pkgs.nixfmt-tree;
