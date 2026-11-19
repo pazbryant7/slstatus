@@ -67,5 +67,6 @@ static const char unknown_str[] = "";
 static const struct arg args[] = {
     {keymap, "layout: %s | ", NULL, 1, -1},
     {datetime, "%s", "%A %B %d - %H:%M ", 1, -1},
+    {run_command, "%s", "/home/bryant/bin/utilities/slstatus-stremio", 0, 1},
     {run_command, "%s", "/home/bryant/bin/utilities/slstatus-recording", 0, 1},
 };
